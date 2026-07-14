@@ -1,0 +1,14 @@
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\bin\Debug\net10.0\C#02G01.exe
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\bin\Debug\net10.0\C#02G01.deps.json
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\bin\Debug\net10.0\C#02G01.runtimeconfig.json
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\bin\Debug\net10.0\C#02G01.dll
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\bin\Debug\net10.0\C#02G01.pdb
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\obj\Debug\net10.0\C#02G01.GeneratedMSBuildEditorConfig.editorconfig
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\obj\Debug\net10.0\C#02G01.AssemblyInfoInputs.cache
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\obj\Debug\net10.0\C#02G01.AssemblyInfo.cs
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\obj\Debug\net10.0\C#02G01.csproj.CoreCompileInputs.cache
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\obj\Debug\net10.0\C#02G01.dll
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\obj\Debug\net10.0\refint\C#02G01.dll
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\obj\Debug\net10.0\C#02G01.pdb
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\obj\Debug\net10.0\C#02G01.genruntimeconfig.cache
+F:\Career\Work\ROUTE Academy\Cycle 48\01 C# Basics\Session 02\Demo\C#02G01Solution\C#02G01\obj\Debug\net10.0\ref\C#02G01.dll
